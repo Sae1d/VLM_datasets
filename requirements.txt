@@ -1,0 +1,16 @@
+numpy>=1.21
+Pillow>=9.0
+torch>=2.0.0
+transformers==4.32
+bitsandbytes>=0.43
+tiktoken
+openai>=1.0
+pandas>=1.3.0
+openpyxl>=3.0.0
+huggingface_hub>=0.20.0
+accelerate
+einops
+scipy
+transformers_stream_generator==0.0.4
+peft
+deepspeed
